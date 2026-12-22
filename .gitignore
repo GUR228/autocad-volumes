@@ -1,0 +1,139 @@
+# ============================================
+# Visual Studio / C# (.NET Framework 4.8)
+# ============================================
+
+# Пользовательские файлы VS (не шарить между разработчиками)
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.rsuser
+
+# Папки сборки
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Временная папка Visual Studio
+.vs/
+
+# Кэш IntelliSense
+*.sdf
+*.sdf.cache
+ipch/
+
+# NuGet (пакеты восстанавливаются автоматически)
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+*.nuget.props
+*.nuget.targets
+*.nupkg
+*.snupkg
+
+# ReSharper (если будешь использовать)
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# VS Code (если будешь использовать)
+.vscode/
+
+# ============================================
+# Python (для папки scripts/)
+# ============================================
+
+# Кэш байт-кода
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Виртуальные окружения
+.Python
+env/
+venv/
+.venv/
+ENV/
+
+# Дистрибутивы
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# mypy, pytest кэш
+.mypy_cache/
+.pytest_cache/
+
+# ============================================
+# AutoCAD / Civil 3D
+# ============================================
+
+# Временные и резервные файлы AutoCAD
+*.bak
+*.dwl
+*.dwl2
+*.sv$
+*.ac$
+*.tmp
+
+# Lock-файлы (чертеж открыт в другом месте)
+*.dwl
+
+# Авто-сохраненные файлы
+*.bak[0-9]
+
+# Файлы визуализации (не нужны в репо)
+*.dxb
+
+# ============================================
+# Операционная система
+# ============================================
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+._*
+.Spotlight-V100
+.Trashes
+
+# ============================================
+# IDE и редакторы
+# ============================================
+
+# JetBrains Rider / ReSharper
+.idea/
+*.sln.iml
+
+# VS Code
+.vscode/
+
+# Notepad++
+nppBackup/
+
+# ============================================
+# Документация и прочее
+# ============================================
+
+# Временные файлы для черновиков
+drafts/
+temp/
+
+# Локальные конфиги (если будут)
+*.local
+local.settings.json
